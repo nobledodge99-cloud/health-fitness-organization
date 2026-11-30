@@ -1263,6 +1263,24 @@ window.DATA = {
      90
     ]
    ]
+  },
+  {
+   "name": "3 Beef & Cheese Quesadillas (Blackstone)",
+   "cat": "Lunch / Dinner",
+   "ings": [
+    [
+     "Flour tortilla (burrito size)",
+     138
+    ],
+    [
+     "Ground beef 85/15 (cooked)",
+     225
+    ],
+    [
+     "Cheese, shredded cheddar / Mexican",
+     90
+    ]
+   ]
   }
  ],
  "micro": {
